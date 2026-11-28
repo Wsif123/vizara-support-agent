@@ -133,6 +133,8 @@ def _send_resend(
         method="POST",
         headers={
             "Authorization": f"Bearer {api_key}",
+            "User-Agent": "Vizara-Support-Agent/1.0",
+            "Accept": "application/json",
             "Content-Type": "application/json",
         },
     )
