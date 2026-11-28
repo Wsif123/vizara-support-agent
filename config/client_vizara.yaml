@@ -3,7 +3,7 @@
 client:
   name: vizara-studio
   display_name: Vizara Studio
-  domain: vizarastudioo.netlify.app
+  domain: vizarastudio.net
   enabled: true
   billing_status: active
 
