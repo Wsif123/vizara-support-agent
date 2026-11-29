@@ -1,29 +1,41 @@
-## Do you offer refunds if I'm not happy with the result?
-We don't offer refunds, but we do offer revisions — depending on your plan, you can request changes until the visual matches your vision (2 revision phases on Starter, unlimited on Growth).
+# Chatbot FAQ
 
-## Can I get my order rushed faster than the standard turnaround?
-Yes. If you need your visuals sooner than your plan's stated delivery window, rush delivery is available for an additional fee — reach out before starting and we'll quote a faster turnaround for your deadline.
+## How much does the chatbot cost?
 
-## Do you work with international clients?
-Yes — Vizara Studio works with clients anywhere in the world, not just locally.
+There are three monthly plans. Starter is $149/month with a $500 one-time setup and 500 conversations per month. Growth is $249/month with a $750 setup and 2,000 conversations per month. Scale is $399/month with a $1,500 setup and 6,000 conversations per month. Annual billing is 15% off the monthly price.
 
-## Can you sign an NDA if my product needs to stay confidential before launch?
-Yes. If your product hasn't launched yet and needs to stay private, we're happy to sign an NDA before any files or product details are shared.
+## Is there a free trial?
 
-## What do you need from me to get started — photos, or the physical product?
-It depends on the project. For some products, photos or product details are enough for our visual engines to work with. For others, we may ask you to ship the physical product so we can capture it directly — we'll let you know which applies once we see what you're working with.
+No. Vizara Studio does not offer a free trial for the chatbot service. We can show a live demo trained on a sample of your content before you commit.
 
-## Do you send raw/unedited files, or only the final version?
-Only the final version. Most projects start from a plain product photo and are built into a full cinematic visual from scratch, so there's no "raw" file to hand over — the finished cinematic piece is the deliverable.
+## How long does setup take?
 
-## What file formats do I receive?
-PNG or JPG for image deliverables, MP4 for video ads. SVG can be provided on request if needed.
+Most chatbots go live in 3–5 business days after Vizara Studio receives the client's content and brand details.
 
-## Do you edit personal or non-product photos?
-We work exclusively with product images — portraits, personal photos, and non-product content aren't something we offer.
+## How does the chatbot learn about my business?
 
-## Where can I see samples of your work?
-You can see real past work directly on our Fiverr gig pages — both include a gallery of previous projects:
+It is trained on the content the client provides — website pages, documents, FAQs, pricing, and policies. It answers from that material only and does not invent prices or policies.
 
-Video ads: https://www.fiverr.com/s/NNRRdmV
-Product photography: https://www.fiverr.com/s/vvll8L1
+## What happens when the chatbot cannot answer a question?
+
+It tells the visitor it will pass the question to a human, collects the visitor's email, and emails the client's team the question, session, and timestamp so a person can follow up.
+
+## Can the chatbot integrate with WhatsApp or Instagram?
+
+No. The chatbot is currently a website widget only. It does not integrate with WhatsApp, Instagram, or other messaging platforms.
+
+## Does the chatbot support languages other than English?
+
+No. The chatbot currently supports English only.
+
+## Can I cancel my subscription?
+
+Yes. Clients can cancel anytime. To avoid being billed for the following month, cancellation should be made in the final 3–4 days before the next billing cycle starts. If a client cancels partway through a month they have already been billed for, they are eligible for a 50% refund of that month's payment.
+
+## What happens to my data if I cancel?
+
+If a client cancels, their business content and chatbot data are deleted from Vizara Studio's systems within about one week.
+
+## Can the chatbot track orders or take payments?
+
+No. It does not have live order tracking or real-time inventory access, and it cannot place orders, process payments, or make account changes.

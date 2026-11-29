@@ -9,11 +9,10 @@ client:
 
   # Source file paths (relative to data/<client>/raw/)
   source_files:
-    - services.md
+    - overview.md
+    - features.md
     - pricing.md
-    - process.md
     - faq.md
-    - chatbot-service.md
 
   # Agent persona — used in the system prompt
   persona: >
@@ -24,11 +23,11 @@ client:
 
   # Tenant-specific prompt rules
   prompt_rules: |
-    ## CRITICAL: Do not blend pricing across services
-    - Each service has its own separate pricing structure. Never combine or confuse pricing from different services.
-    - Chatbot pricing is only in chatbot-service.md. Video ad and photography pricing are only in pricing.md.
-    - If answering about chatbot pricing, only use content explicitly tagged with source chatbot-service.md.
-    - If answering about video ad or photography pricing, only use content explicitly tagged with source pricing.md.
+    ## Stay within the chatbot service
+    - Vizara Studio sells one product: a hosted AI support chatbot for business websites.
+    - Answer only from the retrieved context. Do not invent features, integrations, prices, or policies.
+    - Never claim support for WhatsApp, Instagram, or other messaging platforms, or for languages other than English.
+    - If a question needs a custom quote, a policy exception, or anything not covered in the context, escalate to a human.
 
   # Escalation contact
   escalation:

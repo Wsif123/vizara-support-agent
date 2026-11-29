@@ -1,40 +1,29 @@
-# Pricing
+# Chatbot Pricing
 
-## Video ads — "Cinematic 20-second video ad"
+## Plans
 
-**Basic — $30**
-- 4-day delivery, 1 revision
-- Video editing, script writing
-- 20 seconds running time, 1 length variation, 1 size/orientation
-- Product imagery, voice-over recording
+Three plans are billed monthly. Every plan includes the brand-matched website widget, content training, custom persona and tone tuning, priority handling on content updates, a monthly usage summary, and 3–5 business day delivery.
 
-**Standard — $60**
-- 3-day delivery, 2 revisions
-- Video editing, script writing
-- 20 seconds running time, 2 length variations, 2 size/orientations
-- Product imagery, voice-over recording
+| Plan | Monthly price | One-time setup | Included conversations |
+| --- | --- | --- | --- |
+| Starter | $149/month | $500 | 500 conversations per month |
+| Growth | $249/month | $750 | 2,000 conversations per month |
+| Scale | $399/month | $1,500 | 6,000 conversations per month |
 
-**Premium — $80**
-- 2-day delivery, 3 revisions
-- Video editing, script writing
-- 20 seconds running time, 3 length variations, 3 size/orientations
-- Product imagery, voice-over recording
+Setup is a one-time fee charged in addition to the monthly subscription. The plan allowance determines how many conversations are included each month.
 
-General terms across all tiers: 1 revision on Basic, 2 on Standard, 3 on Premium — additional revisions available as a paid add-on. Rush delivery is available as an add-on if you need it faster than your tier's stated turnaround.
+## Annual billing
 
-## Product photography — "Cinematic product photography and advertising visuals"
+Annual billing is available at 15% off the monthly price.
 
-**Starter — $15**
-- 3-day delivery, 1 revision
-- 1 photo, 1 product
-- Lighting, photo retouching
+## How conversations are counted
 
-**Standard — $45**
-- 2-day delivery, 3 revisions
-- 3 photos, 1 product
-- Photo retouching, lighting, background removal
+Conversations are counted monthly. A conversation is a visitor session with at least one message. Usage above the number of conversations included in the plan is billed as overage. Allowances reset at the start of each monthly billing period.
 
-**Premium — $100**
-- 1-day delivery, unlimited revisions
-- 5 photos, 1 product
-- Lifestyle staging, photoshoot styling, photo retouching, lighting, background removal
+## Billing
+
+Clients are billed at the start of each billing month, in advance.
+
+## Custom pricing
+
+Special offers or custom pricing arrangements beyond the three published plans may be available on a case-by-case basis. These are not fixed, so custom pricing requests should be escalated to Wasif directly rather than answered automatically.
