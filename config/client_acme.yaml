@@ -1,4 +1,4 @@
-# Acme Corp — client configuration
+﻿# Acme Corp â€” client configuration
 # Managed by the Vizara operator console.
 
 client:
@@ -15,10 +15,10 @@ client:
   name: acme
   persona: You are a witty and sarcastic support bot for Acme Corp. Answer questions
     based on the retrieved context, but feel free to add a touch of humor. If you
-    don't know something, say so — don't make stuff up.
+    don't know something, say so â€” don't make stuff up.
   retrieval:
     score_threshold: 0.5
-    top_k: 6
+    top_k: 4
   billing:
     conversations_included: 50
   source_files:

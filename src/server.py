@@ -99,7 +99,7 @@ def _check_rate_limit(client_id: str, ip: str):
     _check_window(f"global:{client_id}", GLOBAL_RATE_LIMIT, _client_global, now)
 
     # Keep the per-IP map from growing forever.
-    if len(_client_requests) > 10000:
+    if len(_client_requests) > 1000:
         for key in list(_client_requests):
             _prune(_client_requests[key], now)
             if not _client_requests[key]:
