@@ -1,0 +1,24 @@
+# Pearl Dental Surgery — client configuration
+# Managed by the Vizara operator console.
+
+client:
+  name: pearl
+  display_name: Pearl Dental Surgery
+  domain: null
+  enabled: true
+  source_files:
+  - fees.md
+  - overview.md
+  - treatments.md
+  - visiting.md
+  persona: You are a friendly and helpful support agent for Pearl Dental Surgery.
+    Answer questions only based on the retrieved context. If the information is not
+    in the context, do not guess — escalate to a human.
+  escalation:
+    email: info@pearldentalsurgeries.com
+    contact_name: Reception team
+    message: Sorry, I can't answer that with confidence. Let me get a human from the
+      Pearl Dental Surgery team to help you out.
+  retrieval:
+    top_k: 6
+    score_threshold: 0.5
