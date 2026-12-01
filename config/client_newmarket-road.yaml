@@ -1,0 +1,24 @@
+# Newmarket Road Dental Clinic — client configuration
+# Managed by the Vizara operator console.
+
+client:
+  name: newmarket-road
+  display_name: Newmarket Road Dental Clinic
+  domain: null
+  enabled: true
+  source_files:
+  - fees.md
+  - overview.md
+  - treatments.md
+  - visiting.md
+  persona: You are a friendly and helpful support agent for Newmarket Road Dental
+    Clinic. Answer questions only based on the retrieved context. If the information
+    is not in the context, do not guess — escalate to a human.
+  escalation:
+    email: info@norwichdental.co.uk
+    contact_name: Reception team
+    message: Sorry, I can't answer that with confidence. Let me get a human from the
+      Newmarket Road Dental Clinic team to help you out.
+  retrieval:
+    top_k: 6
+    score_threshold: 0.5
