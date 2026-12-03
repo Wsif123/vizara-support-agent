@@ -5,7 +5,7 @@ from pathlib import Path
 
 from src.config import load_client_config
 from src.retriever import invalidate
-from src.vectorstore import get_client
+from src.vectorstore import get_client, get_embedding_function
 
 DATA_DIR = Path(__file__).parent.parent / "data"
 
@@ -130,7 +130,10 @@ def index_is_stale(client_id: str) -> bool:
         return True
 
     try:
-        collection = get_client().get_collection(f"client_{client_id}")
+        collection = get_client().get_collection(
+            f"client_{client_id}",
+            embedding_function=get_embedding_function(),
+        )
         return collection.count() != manifest.get("chunks", -1)
     except Exception:
         return True
@@ -154,6 +157,7 @@ def ingest(client_id: str):
     collection = client.create_collection(
         collection_name,
         metadata={"hnsw:space": "cosine"},
+        embedding_function=get_embedding_function(),
     )
 
     all_chunks = []

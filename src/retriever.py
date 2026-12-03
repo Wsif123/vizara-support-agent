@@ -1,6 +1,6 @@
 import threading
 
-from src.vectorstore import get_client
+from src.vectorstore import get_client, get_embedding_function
 
 _collections: dict[str, object] = {}
 _collections_lock = threading.Lock()
@@ -21,7 +21,10 @@ def _get_collection(client_id: str):
 
     collection_name = f"client_{client_id}"
     try:
-        collection = get_client().get_collection(collection_name)
+        collection = get_client().get_collection(
+            collection_name,
+            embedding_function=get_embedding_function(),
+        )
     except Exception:
         # No data ingested for this client yet (or collection missing after
         # a fresh deploy). Return None so the agent escalates cleanly

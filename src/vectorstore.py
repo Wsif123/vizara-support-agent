@@ -2,10 +2,12 @@ from pathlib import Path
 
 import chromadb
 from chromadb.config import Settings
+from chromadb.utils import embedding_functions
 
 CHROMA_DIR = Path(__file__).parent.parent / "chroma_db"
 
 _client = None
+_embedding_function = None
 
 
 def get_client():
@@ -22,3 +24,16 @@ def get_client():
             settings=Settings(anonymized_telemetry=False),
         )
     return _client
+
+
+def get_embedding_function():
+    """Return one shared ONNX embedding function for the whole process.
+
+    A new DefaultEmbeddingFunction loads another ~105 MB ONNX session. Ingest
+    and query used to create separate instances, which doubled the footprint
+    on a 512 MB instance and pushed the process into OOM.
+    """
+    global _embedding_function
+    if _embedding_function is None:
+        _embedding_function = embedding_functions.DefaultEmbeddingFunction()
+    return _embedding_function

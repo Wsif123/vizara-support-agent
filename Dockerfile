@@ -20,8 +20,10 @@ COPY . .
 
 RUN python -c "\
 import sys; sys.path.insert(0, '.'); \
+from src.registry import all_clients; \
 from src.ingest import ingest; \
-ingest('vizara'); \
+[ingest(cid) for cid, item in sorted(all_clients().items()) \
+ if item['enabled'] and item['config'].get('source_files')]; \
 print('--- chroma_db populated in image ---')"
 
 EXPOSE 8000
